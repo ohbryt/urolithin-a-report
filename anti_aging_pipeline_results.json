@@ -1,0 +1,1161 @@
+{
+  "pipeline": "Anti-Aging Drug Discovery",
+  "reference": "Cn1ccc(=O)n(-c2ccc(O)c(C(=O)O)c2)c1=O",
+  "targets": {
+    "mitophagy": [
+      "PGC-1\u03b1",
+      "TFAM",
+      "BNIP3",
+      "NIX",
+      "FUNDC1"
+    ],
+    "AMPK": [
+      "PRKAA1",
+      "PRKAA2",
+      "LKB1",
+      "AMPK\u03b1",
+      "AMPK\u03b2"
+    ],
+    "SIRT1": [
+      "SIRT1",
+      "SIRT3",
+      "SIRT5",
+      "NAD+",
+      "PGC-1\u03b1"
+    ],
+    "mTOR": [
+      "MTOR",
+      "mTORC1",
+      "mTORC2",
+      "ULK1",
+      "ATG13"
+    ]
+  },
+  "step1_variants": 32,
+  "step2_scored": 32,
+  "step3_de_novo": 0,
+  "step4_final": 32,
+  "candidates": [
+    {
+      "smiles": "CCOc1ccc(C(=O)O)cc1C(=O)NCC",
+      "MW": 237.25,
+      "LogP": 1.53,
+      "TPSA": 75.63,
+      "HBD": 2,
+      "HBA": 3,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 18,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.04
+    },
+    {
+      "smiles": "OCc1ccc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 238.24,
+      "LogP": 1.44,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 4,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 28,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.04
+    },
+    {
+      "smiles": "Cc1c(O)cc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 238.24,
+      "LogP": 1.97,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 29,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.04
+    },
+    {
+      "smiles": "CCOc1ccc(C(=O)O)cc1C(=O)O",
+      "MW": 210.18,
+      "LogP": 1.48,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 3,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.2,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 2,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "OCc1ccc(C(=O)O)cc1C(=O)OCC",
+      "MW": 224.21,
+      "LogP": 1.05,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 12,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "Cc1c(O)cc(C(=O)O)cc1C(=O)OCC",
+      "MW": 224.21,
+      "LogP": 1.58,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 4,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 13,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "CCOc1c(O)cc(C(=O)O)cc1C(=O)OCC",
+      "MW": 254.24,
+      "LogP": 1.67,
+      "TPSA": 93.06,
+      "HBD": 2,
+      "HBA": 5,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 14,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "Cc1ccc(C(=O)O)cc1C(=O)NCC",
+      "MW": 207.23,
+      "LogP": 1.44,
+      "TPSA": 66.4,
+      "HBD": 2,
+      "HBA": 2,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 17,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "COc1ccc(C(=O)O)cc1C(=O)NCC",
+      "MW": 223.23,
+      "LogP": 1.14,
+      "TPSA": 75.63,
+      "HBD": 2,
+      "HBA": 3,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 19,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "Cc1c(O)cc(C(=O)O)cc1C(=O)NCC",
+      "MW": 223.23,
+      "LogP": 1.15,
+      "TPSA": 86.63,
+      "HBD": 3,
+      "HBA": 3,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 21,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "CCOc1c(O)cc(C(=O)O)cc1C(=O)NCC",
+      "MW": 253.25,
+      "LogP": 1.24,
+      "TPSA": 95.86,
+      "HBD": 3,
+      "HBA": 4,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 22,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "CCOc1c(O)cc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 268.26,
+      "LogP": 2.06,
+      "TPSA": 93.06,
+      "HBD": 2,
+      "HBA": 5,
+      "NumRotatableBonds": 6,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.38,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 30,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "COc1c(O)cc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 254.24,
+      "LogP": 1.67,
+      "TPSA": 93.06,
+      "HBD": 2,
+      "HBA": 5,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 31,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "OCc1c(O)cc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 254.24,
+      "LogP": 1.15,
+      "TPSA": 104.06,
+      "HBD": 3,
+      "HBA": 5,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 32,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 1.0
+    },
+    {
+      "smiles": "CCOc1c(O)cc(C(=O)O)cc1C(=O)O",
+      "MW": 226.18,
+      "LogP": 1.19,
+      "TPSA": 104.06,
+      "HBD": 3,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.2,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 6,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.0,
+        "permeability": "Medium",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.96
+    },
+    {
+      "smiles": "COc1c(O)cc(C(=O)O)cc1C(=O)OCC",
+      "MW": 240.21,
+      "LogP": 1.28,
+      "TPSA": 93.06,
+      "HBD": 2,
+      "HBA": 5,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 15,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.0,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.96
+    },
+    {
+      "smiles": "OCc1ccc(C(=O)O)cc1C(=O)NCC",
+      "MW": 223.23,
+      "LogP": 0.63,
+      "TPSA": 86.63,
+      "HBD": 3,
+      "HBA": 3,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 20,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.0,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.96
+    },
+    {
+      "smiles": "COc1c(O)cc(C(=O)O)cc1C(=O)O",
+      "MW": 212.16,
+      "LogP": 0.8,
+      "TPSA": 104.06,
+      "HBD": 3,
+      "HBA": 4,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 7,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.92
+    },
+    {
+      "smiles": "OCc1c(O)cc(C(=O)O)cc1C(=O)OCC",
+      "MW": 240.21,
+      "LogP": 0.76,
+      "TPSA": 104.06,
+      "HBD": 3,
+      "HBA": 5,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 16,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.92
+    },
+    {
+      "smiles": "COc1c(O)cc(C(=O)O)cc1C(=O)NCC",
+      "MW": 239.23,
+      "LogP": 0.85,
+      "TPSA": 95.86,
+      "HBD": 3,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 23,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.93,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.92
+    },
+    {
+      "smiles": "OCc1c(O)cc(C(=O)O)cc1C(=O)O",
+      "MW": 212.16,
+      "LogP": 0.28,
+      "TPSA": 115.06,
+      "HBD": 4,
+      "HBA": 4,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 8,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.2
+      },
+      "target_composite": 0.9,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.9
+    },
+    {
+      "smiles": "OCc1c(O)cc(C(=O)O)cc1C(=O)NCC",
+      "MW": 239.23,
+      "LogP": 0.33,
+      "TPSA": 106.86,
+      "HBD": 4,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 24,
+      "target_scores": {
+        "mitophagy": 1.1,
+        "AMPK": 0.99,
+        "SIRT1": 0.94,
+        "mTOR": 0.2
+      },
+      "target_composite": 0.9,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.9
+    },
+    {
+      "smiles": "Cc1ccc(C(=O)O)cc1C(=O)O",
+      "MW": 180.16,
+      "LogP": 1.39,
+      "TPSA": 74.6,
+      "HBD": 2,
+      "HBA": 2,
+      "NumRotatableBonds": 2,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 1,
+      "target_scores": {
+        "mitophagy": 0.9,
+        "AMPK": 0.81,
+        "SIRT1": 0.77,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.77,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.9
+    },
+    {
+      "smiles": "COc1ccc(C(=O)O)cc1C(=O)O",
+      "MW": 196.16,
+      "LogP": 1.09,
+      "TPSA": 83.83,
+      "HBD": 2,
+      "HBA": 3,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 3,
+      "target_scores": {
+        "mitophagy": 0.9,
+        "AMPK": 0.81,
+        "SIRT1": 0.77,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.77,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.9
+    },
+    {
+      "smiles": "CCOc1ccc(C(=O)O)cc1C(=O)OCC",
+      "MW": 238.24,
+      "LogP": 1.96,
+      "TPSA": 72.83,
+      "HBD": 1,
+      "HBA": 4,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 10,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.89
+    },
+    {
+      "smiles": "Cc1ccc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 222.24,
+      "LogP": 2.26,
+      "TPSA": 63.6,
+      "HBD": 1,
+      "HBA": 3,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 25,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.89
+    },
+    {
+      "smiles": "CCOc1ccc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 252.27,
+      "LogP": 2.35,
+      "TPSA": 72.83,
+      "HBD": 1,
+      "HBA": 4,
+      "NumRotatableBonds": 6,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.38,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 26,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.89
+    },
+    {
+      "smiles": "COc1ccc(C(=O)O)cc1C(=O)OCCC",
+      "MW": 238.24,
+      "LogP": 1.96,
+      "TPSA": 72.83,
+      "HBD": 1,
+      "HBA": 4,
+      "NumRotatableBonds": 5,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.33,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 27,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.2,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.89
+    },
+    {
+      "smiles": "Cc1c(O)cc(C(=O)O)cc1C(=O)O",
+      "MW": 196.16,
+      "LogP": 1.1,
+      "TPSA": 94.83,
+      "HBD": 3,
+      "HBA": 3,
+      "NumRotatableBonds": 2,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 5,
+      "target_scores": {
+        "mitophagy": 0.9,
+        "AMPK": 0.81,
+        "SIRT1": 0.77,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.77,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.0,
+        "permeability": "Medium",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.86
+    },
+    {
+      "smiles": "Cc1ccc(C(=O)O)cc1C(=O)OCC",
+      "MW": 208.21,
+      "LogP": 1.87,
+      "TPSA": 63.6,
+      "HBD": 1,
+      "HBA": 3,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 9,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.85
+    },
+    {
+      "smiles": "COc1ccc(C(=O)O)cc1C(=O)OCC",
+      "MW": 224.21,
+      "LogP": 1.57,
+      "TPSA": 72.83,
+      "HBD": 1,
+      "HBA": 4,
+      "NumRotatableBonds": 4,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.27,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 11,
+      "target_scores": {
+        "mitophagy": 0.8,
+        "AMPK": 0.72,
+        "SIRT1": 0.68,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.69,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 1.1,
+        "permeability": "High",
+        "metabolic_stability": "Good",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Possible"
+      },
+      "combined_score": 0.85
+    },
+    {
+      "smiles": "OCc1ccc(C(=O)O)cc1C(=O)O",
+      "MW": 196.16,
+      "LogP": 0.58,
+      "TPSA": 94.83,
+      "HBD": 3,
+      "HBA": 3,
+      "NumRotatableBonds": 3,
+      "NumAromaticRings": 1,
+      "FractionCSP3": 0.11,
+      "Lipinski": {
+        "MW_ok": true,
+        "LogP_ok": true,
+        "HBD_ok": true,
+        "HBA_ok": true
+      },
+      "is_druglike": true,
+      "id": 4,
+      "target_scores": {
+        "mitophagy": 0.9,
+        "AMPK": 0.81,
+        "SIRT1": 0.77,
+        "mTOR": 0.4
+      },
+      "target_composite": 0.77,
+      "source": "analog",
+      "admet": {
+        "oral_bioavailability_score": 0.9,
+        "permeability": "Medium",
+        "metabolic_stability": "Moderate",
+        "toxicity_risk": "Low",
+        "CNS_penetration": "Limited"
+      },
+      "combined_score": 0.82
+    }
+  ],
+  "execution_time_seconds": 5.29
+}

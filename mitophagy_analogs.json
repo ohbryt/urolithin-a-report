@@ -1,0 +1,9 @@
+{
+  "smiles": [],
+  "properties": [],
+  "valid_count": 0,
+  "druglike_count": 0,
+  "errors": [
+    "module 'rdkit.Chem.Descriptors' has no attribute 'NumHBA'"
+  ]
+}
